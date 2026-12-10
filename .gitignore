@@ -1,0 +1,23 @@
+# Archivos de compilación
+build/
+*.o
+*.a
+*.so
+*.out
+a.out
+
+# Depuración de código
+core
+core.*
+vgcore.*
+
+# Archivos generados por los programas
+# Entradas de prueba en datos/ (Si llega a haber), lo generado va en salida/
+salida/
+
+# Archivos de configuración de editories
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*~
